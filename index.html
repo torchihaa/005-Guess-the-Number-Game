@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Magic Zahlenspiel</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main class="card">
+<header>
+<h1>Magic Zahlenspiel</h1>
+<p class="sub">Errate die Zahl zwischen <span id="range">1 — 100</span></p>
+</header>
+
+<section class="game">
+<div class="status">
+<div>Versuche übrig: <strong id="tries">0</strong></div>
+<div>Schwierigkeit: <strong id="diff">Mittel</strong></div>
+</div>
+
+<div class="controls">
+<input id="guess" type="number" placeholder="Dein Tipp" />
+<button id="submit">Raten</button>
+</div>
+
+<div id="message" class="message">Viel Erfolg!</div>
+
+<ul id="history" class="history"></ul>
+
+<div class="footer-controls">
+<label for="difficulty">Schwierigkeit:</label>
+<select id="difficulty">
+<option value="leicht">Leicht</option>
+<option value="mittel" selected>Mittel</option>
+<option value="schwer">Schwer</option>
+</select>
+<button id="restart">Neues Spiel</button>
+</div>
+</section>
+</main>
+
+<div id="modal" class="modal hidden">
+<div class="modal-card">
+<h2 id="modal-title">Spiel beendet</h2>
+<p id="modal-text"></p>
+<div class="modal-actions">
+<button id="try-again">Nochmals spielen</button>
+<button id="close">Schließen</button>
+</div>
+</div>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
